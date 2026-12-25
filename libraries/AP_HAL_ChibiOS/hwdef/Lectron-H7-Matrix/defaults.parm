@@ -1,4 +1,4 @@
-# Lectron Matrix defaults
+# Lectron H7 Matrix defaults
 
 # Ethernet - static IP 192.168.40.20/24
 NET_ENABLE 1
