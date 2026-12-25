@@ -70,6 +70,8 @@ PD9 USART3_RX USART3 NODMA
 PC6  USART6_TX USART6
 PC7  USART6_RX USART6
 
+define DEFAULT_SERIAL5_PROTOCOL SerialProtocol_MAVLink2
+
 # GPS1 + INA238
 PB8  I2C1_SCL I2C1
 PB9  I2C1_SDA I2C1
@@ -268,7 +270,5 @@ DMA_PRIORITY SPI1* SPI2* SPI3* TIM5* TIM4* SPI5* USART* UART* SDMMC*
 
 # enable FAT filesystem support (needs a microSD defined via SDMMC)
 define HAL_OS_FATFS_IO 1
-
-define AP_BOOTLOADER_FLASHING_ENABLED 0
 
 ROMFS io_firmware.bin Tools/IO_Firmware/iofirmware_f103_lowpolh.bin
